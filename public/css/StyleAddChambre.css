@@ -1,0 +1,94 @@
+#AddChambre {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content-hotel {
+    border: 1px solid var(--border-color);
+    padding: 2rem;
+    box-shadow: 0px 0px 30px 0px var(--toggle-color);
+}
+.row {
+    width: 100%;
+    margin: 15px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.input {
+    width: 350px;
+    padding: 10px;
+    margin: 10px;
+    background: var(--title-icon-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+}
+.input::placeholder{
+    color: var(--text-color);
+}
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+input.file.input {
+    display: none;
+}
+label.NameLabel {
+    color: var(--text-color);
+}
+i.fa-solid.fa-cloud-arrow-up {
+    color: var(--text-color);
+}
+#Lit {
+    width: 33%;
+}
+#btn-upload {
+    padding: 10px;
+    color: var(--text-color);
+    background: var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+}
+.btn-ValRes{
+    margin: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    color: var(--white-color);
+    background: var(--secande-color);
+}
+.btn-ValRes:hover{
+    background: var(--hover-color); 
+    transition: .5s ease; 
+}
+select option[value="0"] {
+    color: var(--text-color);
+}
+@media screen and (max-width: 870px){
+    .input {
+        width: 100%;
+        display: flex;
+    }
+    span {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    #btn-upload {
+        padding: 10px;
+        margin: 10px;
+        text-align: center;
+        color: var(--text-color);
+        background: var(--border-color);
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    .row{
+        display: block;
+        margin: auto;
+    }
+}

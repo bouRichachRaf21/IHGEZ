@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+:root{
+  --primary-color: #646FD4;
+  --secande-color:#3745c2;
+  --hover-color: #242F9B;
+  --white-color: #fff;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--secande-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.Section.ResetPassword {
+    width: 100%;
+    min-height: 90vh;
+    background: var(--white-color);
+}
+.FormReset {
+    padding: 0 36px 24px;
+    width: 31%;
+    position: relative;
+    top: 100px;
+    margin: auto;
+    background: var(--white-color);
+    box-shadow: 0px 0px 30px 2px #dfdfdfe8;
+}
+h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: 1.3rem;
+    color: #404145;
+    font-weight: 600;
+}
+p {
+    font-size: 0.85rem;
+}
+.form-header {
+    padding-bottom: 20px;
+}
+#email {
+    width: 100%;
+    background-color: #f0f0f0;
+    height: 54px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    padding: 13px;
+    outline: none;
+}
+.input{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+#Envoyer {
+    width: 100%;
+    padding: 12px;
+    background: var(--secande-color);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    cursor: pointer;
+}
+#Envoyer:hover {
+    background-color: var(--hover-color);
+    transition: .5s ease;
+}
+#linkSignin{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    color: var(--secande-color);
+}
+#linkSignin:hover{
+    color: var(--hover-color);
+    transition: .5s ease;
+}
+.input-field {
+    max-width: 380px;
+    width: 100%;
+    background-color: #f0f0f0;
+    margin: 10px 0;
+    height: 55px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 15% 85%;
+    padding: 0 0.4rem;
+    position: relative;
+}
+.input-field i {
+    text-align: center;
+    line-height: 55px;
+    color: #acacac;
+    transition: 0.5s;
+    font-size: 1.1rem;
+}
+.input-field input {
+    background: none;
+    outline: none;
+    border: none;
+    line-height: 1;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #333;
+}
+.input-field input::placeholder {
+    color: #aaa;
+    font-weight: 500;
+  }
+  @media screen and (max-width: 1024px){
+    .FormReset {
+        width: 41%;
+    }
+ }
+ @media screen and (max-width: 767px){
+    .FormReset {
+        width: 54%;
+    }
+ }
+ @media screen and (max-width: 500px){
+    .FormReset {
+        width: 90%;
+    }
+ }

@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+@import url('http://fonts.cdnfonts.com/css/anurati');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --primary-color: #646FD4;
+  --secande-color:#3745c2;
+  --hover-color: #242F9B;
+  --white-color: #fff;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--secande-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  color: #6c757d;
+  background: white;
+}
+.Footer {
+    width: 100%;
+    background: #f5f7f9;
+}
+.FooterConte {
+    max-width: 1140px;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    padding: 2rem;
+}
+.Col {
+    width: 33%;
+    padding: 30px;
+}
+.Heading-Footer {
+    text-transform: uppercase;
+    font-size: 1rem;
+    color: #6c757d;
+    font-weight: 600;
+}
+p {
+    padding-bottom: 15px;
+}
+.Logo{
+    text-decoration: none;
+    color: var(--secande-color);
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: 'Anurati', sans-serif;
+    letter-spacing: 3px;
+}
+.ContentFooter {
+    margin-top: 20px;
+}
+.text-reset {
+    all: unset;
+    cursor: pointer;
+}
+i.fas {
+    margin-right: 10px;
+}
+i.fab {
+    font-size: 19px;
+    margin-right: 10px;
+}
+.Copyright {
+    width: 80%;
+    margin: auto;
+    font-size: 14px;
+    border-top: 1px solid #dbdbdb;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-link {
+    all: unset;
+    cursor: pointer;
+    font-weight: 600;
+}
+.footer-SocialMedia a i.fab.fa-facebook {
+    color: #4267B2;
+}
+.footer-SocialMedia i.fab.fa-whatsapp {
+    color: #00A477;
+}
+.footer-SocialMedia i.fab.fa-twitter {
+    color: #1DA1F2;
+}
+.footer-SocialMedia i.fab.fa-youtube {
+    color: #FF0000;
+}
+
+@media screen and (max-width: 767px){
+    .Col {
+        width: 100%;
+        padding: 30px;
+        text-align: center;
+    }
+    .FooterConte {
+        max-width: 1140px;
+        display: block;
+        margin: auto;
+        padding: 2rem;
+    }
+    .Copyright{
+        display:block;
+        align-items: center;
+        padding-bottom: 5rem;
+    }
+    #copyright {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #developeurs{
+        display: inline-block;
+        text-align: center;
+    }
+}

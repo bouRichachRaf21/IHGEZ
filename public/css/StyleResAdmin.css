@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root{
+  --primary-color: #646FD4;
+  --secande-color:#3745c2;
+  --hover-color: #242F9B;
+  --white-color: #fff;
+}
+body.dark{
+    --primary-color: #3A3B3C;
+    --secande-color:#3A3B3C;
+    --hover-color: #3A3B3C;
+    --white-color: #3A3B3C;
+    --panel-color: #242526;
+    --text-color: #CCC;
+    --black-light-color: #CCC;
+    --border-color: #4D4C4C;
+    --toggle-color: #FFF;
+    --box1-color: #3A3B3C;
+    --box2-color: #3A3B3C;
+    --box3-color: #3A3B3C;
+    --box4-color: #3A3B3C;
+    --title-icon-color: #CCC;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--secande-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+body,input {
+  font-family: "Poppins", sans-serif;
+}
+a.xmark {
+    color: #00d170;
+    font-size: 17px;
+}
+a.check {
+    color: red;
+    font-size: 17px;
+}
+.Condition-btn {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Condition-btn label {
+    color: var(--text-color);
+}
+.body-condition {
+    width: 55%;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+#btn-filtrer button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+    width: 72px;
+    height: 28px;
+    border: none;
+    font-weight: 600;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#btn-filtrer button:hover {
+    background-color: rgb(207, 207, 207);
+    transition: .4s ease;
+}
+.OptionsStatut{
+    padding: 10px;
+    text-align: center;
+}
+.Table-Reservation{
+    margin-top: 1.5rem;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    border-collapse: collapse;
+    padding: 7px;
+    color: var(--text-color);
+    text-align: center;
+}
+#TableReservation {
+    width: 96%;
+    margin: auto;
+    border-collapse: collapse;
+}
+.Action {
+    all: unset;
+    background: #cbcbcb;
+    color: #000;
+    font-size: .9rem;
+    border-radius: 3px;
+    padding: 5px;
+    cursor: pointer;
+}
+#ref i {
+    color: red;
+}
+i.fa-solid.fa-angle-right {
+    position: absolute;
+    left: 10px;
+}
+
+button.searche {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    right: 7px;
+    border: none;
+    border-radius: 8px;
+    font-size: 22px;
+    z-index: 10;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--black-light-color);
+    cursor: pointer;
+}
+
+@media (max-width: 1000px){
+    #TableReservation{
+        display: flex;
+        border: none;
+        overflow-X: scroll;
+    }
+    .body-condition {
+        width: 70%;
+    }
+}
+@media (max-width: 750px){
+    .body-condition {
+        width: 100%;
+    }
+}
+@media (max-width: 500px){
+    .body-condition {
+        display: block;
+        width: 80%;
+    }
+    #btn-filtrer button{
+        margin: auto;
+    }
+    .statut-span{
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        padding: 5px;
+    }
+}

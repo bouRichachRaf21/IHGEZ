@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+@import url('http://fonts.cdnfonts.com/css/anurati');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  color: var(--text-color);
+}
+:root{
+  --primary-color: #646FD4;
+  --secande-color:#3745c2;
+  --hover-color: #242F9B;
+  --white-color: #fff;
+  --text-color: #000;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--secande-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+.btn-Download {
+    margin: 1rem;
+    padding: 10px;
+    background: var(--border-color);
+    border-radius: 10px;
+}
+.resdow-btn {
+    cursor: pointer;
+}
+i.fa-solid.fa-file-arrow-down {
+    color: var(--secande-color);
+}
+.resdow-btn a {
+    all: unset;
+    margin-left: 10px;
+    color: var(--text-color);
+    cursor: pointer;
+}
+.btn-Download:hover {
+    background-color: #a7a7a7;
+    transition: .4s ease;
+}
+.More-Information {
+    width: 80%;
+    margin: auto;
+}
+.row-msg {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.Content {
+    width: 100%;
+}
+.NameLabel {
+    width: 100%;
+    color: var(--text-color);
+}
+#fieldset {
+    position: relative;
+    top: 1rem;
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    padding: 1rem;
+}
+textarea {
+    height: 200px;
+    width: 100%;
+    border: none;
+    outline: none;
+    resize: none;
+    border-radius: 8px;
+    background: var(--title-icon-color);
+    color: black;
+    font-weight: 600;
+    padding: 10px;
+
+}
+.inputsMsg {
+    width: 100%;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    background: var(--title-icon-color);
+    color: black;
+    font-weight: 600;
+}
+.More-Information > label {
+    display: block;
+    padding: 15px 0;
+}
+.content {
+    margin: 1px;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+.content fieldset {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin: 1rem;
+    padding: 1rem;
+}
+.content fieldset > legend {
+    font-size: 1rem;
+    color: #202020;
+    font-weight: 500;
+}
+.LogoName {
+    font-family: 'Anurati', sans-serif;
+    color: var(--secande-color);
+    display: flex;
+    font-size: 2rem;
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.Num-Reservation {
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.info {
+    font-weight: 600;
+    margin-left: 1.2rem;
+}
+.Row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 15px;
+    padding: 1rem 0;
+}
+.StatutReservation {
+    width: 42%;
+    margin: auto;
+    padding: 5px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #ddd;
+}
+.Accepter {
+    font-weight: 600;
+    margin-left: 1.2rem;
+    color: rgb(0, 165, 96);
+}
+.Refuser {
+    font-weight: 600;
+    margin-left: 1.2rem;
+    color: red;
+}
+.EnAttente{
+    font-weight: 600;
+    margin-left: 1.2rem;
+    color: var(--secande-color);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:800px){
+    .More-Information {
+        width: 100%;
+        margin: auto;
+    }
+}
+@media (max-width:550px){
+    .dash-content .title .text {
+        font-size: 19px;
+    }
+}
+@media (max-width:500px){
+    .More-Information {
+        width: 100%;
+        margin: auto;
+    }
+    .inputsMsg {
+        margin: 14px 0;
+    }
+    .row-msg {
+        display: block;
+    }
+
+}
+@media (max-width:320px){
+    .dash-content .title .text {
+        font-size: 15px;
+    }
+}

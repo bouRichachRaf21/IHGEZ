@@ -1,0 +1,17 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Reset extends Model
+{
+    use HasFactory;
+    protected $table = 'reset';
+    protected $primaryKey = 'idreser';
+    public $timestamps = false;
+    protected $fillable = [
+         'Email','Code'
+    ];
+}

@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;600&display=swap');
+
+:root{
+    --primary-color: #646FD4;
+    --secande-color:#3745c2;
+    --hover-color: #242F9B;
+    --white-color: #fff;
+    --black:#130f40;
+    --light-color:#666;
+    --box-shadow:0 .5rem 1rem rgba(0,0,0,.1);
+    --border:.1rem solid rgba(0,0,0,.1);
+}
+#hotels {
+    width: 80%;
+    margin: auto;
+}
+.heading {
+    padding: 2rem;
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--black);
+}
+
+.heading span{
+    position: relative;
+    z-index: 0;
+}
+
+.heading span::before{
+    content: '';
+    position: absolute;
+    bottom:1rem; left:0;
+    height: 100%;
+    width: 100%;
+    background: var(--secande-color);
+    z-index: -1;
+    clip-path: polygon(0 93%, 96% 80%, 107% 89%, 0% 108%);
+}
+
+.btn-reserver{
+    display: inline-block;
+    padding: 8px 19px;
+    background: var(--secande-color);
+    color: var(--white-color);
+    cursor: pointer;
+    border-radius: 0.5rem;
+    font-size: 18px;
+    text-align: center;
+}
+
+.btn-reserver:hover{
+    background:var(--hover-color);
+    transition: .5s ease;
+}
+.hotels .hotels-slider{
+    padding-bottom: 5rem;
+}
+
+.hotels .hotels-slider .box{
+    text-align: center;
+}
+
+.hotels .hotels-slider .box img{
+    width:100%;
+    height: 260px;
+    transform: scale(.8);
+    opacity: .5;
+    border-radius: 10px;
+}
+
+.hotels .hotels-slider .box .content{
+    padding-top: 1rem;
+    transform: scale(0);
+}
+
+.hotels .hotels-slider .swiper-slide-active .content{
+    transform: scale(1);
+}
+
+.hotels .hotels-slider .swiper-slide-active img{
+    transform: scale(1);    
+    opacity: 1;
+}
+
+.hotels .hotels-slider .box .content h3{
+    font-size: 1.5rem;
+    color:var(--black);
+}
+
+.hotels .hotels-slider .box .content .etoile{
+    font-size: 1.2rem;
+    color:#f5cc00;
+    padding:1rem 0;
+    font-weight: bolder;
+}
+
+.hotels .hotels-slider .box .content .etoile span{
+    color:var(--light-color);
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.hotels .hotels-slider .box .content p{
+    font-size: 0.9rem;
+    color:var(--light-color);
+    padding: 1rem 0;
+    padding-top: 1.5rem;
+    border-top: var(--border);
+}
+
+.hotels .hotels-slider .box .content span{
+    font-size: 1rem;
+    color:var(--hover-color);
+    padding:0 .5rem;
+}
+
+.swiper-pagination-bullet-active{
+    background: var(--hover-color);
+}

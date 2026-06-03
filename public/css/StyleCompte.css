@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+@import url('http://fonts.cdnfonts.com/css/anurati');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+:root{
+  --primary-color: #646FD4;
+  --secande-color:#3745c2;
+  --hover-color: #242F9B;
+  --white-color: #fff;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--secande-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.title {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+  padding: 10px;
+  color: #727272;
+  background: #ededed;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.title i{
+  margin: 0 10px;
+  color: var(--secande-color);
+}
+.content-form {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4rem 4rem;
+}
+.Person-Information, .change-password{
+  width: 48%;
+  border: 1px solid #d3d3d3;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.Person-Information > div, .change-password > div{
+  display: flex;
+  align-items: center;
+  margin: 25px 0px;
+}
+.NameLabel {
+  width: 100%;
+}
+.fa-eye {
+  position: relative;
+  right: 28px;
+  cursor: pointer;
+}
+.inputs {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+.inputs:focus{
+  color: #666666;
+  font-weight: 600;
+}
+.btnForm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.input-submit {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  color: var(--white-color);
+  background: var(--secande-color);
+  font-weight: 600;
+  cursor: pointer;
+}
+.input-submit:hover {
+  background-color: var(--hover-color);
+  transition: .5s ease;
+}
+@media screen and (max-width: 830px){
+  .form-InformationClient {
+    position: relative;
+    top: 2rem;
+}
+  .content-form {
+    position: relative;
+    display: block;
+    margin: 4rem 2rem;
+}
+.Person-Information, .change-password {
+  width: 100%;
+  border: 1px solid #d3d3d3;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  }
+  .Person-Information > div, .change-password > div {
+    position: relative;
+    display: block;
+    align-items: center;
+    margin: 25px 0px;
+  }
+  .inputs {
+    width: 100%;
+    padding: 10px;
+    margin-top: 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+  }
+  .fa-eye {
+    position: absolute;
+    bottom: 13px;
+    right: 15px;
+    cursor: pointer;
+}
+  .title {
+    width: 100%;
+    padding: 10px;
+  }
+  .btnForm{
+    display: flex;
+  }
+}

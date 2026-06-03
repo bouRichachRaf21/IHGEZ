@@ -1,0 +1,271 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+:root{
+  --primary-color: #646FD4;
+  --secande-color:#3745c2;
+  --hover-color: #242F9B;
+  --white-color: #fff;
+}
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--secande-color);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+body,input {
+  font-family: "Poppins", sans-serif;
+}
+section.masthead {
+    padding-top: 17rem;
+}
+section.masthead .masthead-heading {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+section.masthead {
+    padding-top: 12rem;
+    padding-bottom: 10rem;
+    height: 90vh;
+    color: #fff;
+    background-image: url(../images/img/BackgroundHotels.jpg);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center center;
+    background-size: cover;
+    filter: drop-shadow(0 5mm 2mm #ddd);
+}
+section.masthead .masthead-subheading {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.formRese {
+    display: flex;
+    justify-content: center;
+}
+.reservation{
+        background: #ffffff87;
+        border-radius: 10px;
+        padding: 29px;
+        text-align: center;
+}
+#Country {
+    padding: 7px 10px 7px 10px;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+.City{
+    padding: 7px 10px 7px 10px;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+#DateDepart{
+    padding: 5px 10px 5px 10px;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+#DateArivee {
+    padding: 5px 10px 5px 10px;
+    font-size: 13px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+#Rechercher {
+    padding: 9px 10px 9px 10px;
+    font-size: 13px;
+    background: var(--secande-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    cursor: pointer;
+}
+.Content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.row {
+    --bs-gutter-x: -14.5rem;
+    --bs-gutter-y: 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: calc(var(--bs-gutter-y) * -1);
+    margin-right: calc(var(--bs-gutter-x) * -.5);
+    margin-left: calc(var(--bs-gutter-x) * -.5);
+}
+.Article {
+    width: 30%;
+    background: #fff;
+    margin: 1.5%;
+    margin-top: 3rem;
+    text-align: center;
+    box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%);
+}
+.Hotel-caption {
+    margin: 1.5rem 1rem;
+}
+.Hotel-caption-heading {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+.Hotel-Etoile {
+    padding: 5px;
+}
+.modal {
+    position: fixed;
+    top: 2rem;
+    left: 0;
+    z-index: 1060;
+    display: none;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    outline: 0;
+}
+h2.text-uppercase {
+    font-size: 2rem;
+    font-weight: 700;
+}
+.fade {
+    transition: opacity .15s linear;
+}
+.modal.fade .modal-dialog {
+    transition: transform .3s ease-out;
+    transform: translate(0,-50px);
+}
+.More-Info-Hotel .modal-dialog {
+    margin: 1rem;
+    max-width: 100vw;
+    background: #f7f7f7;
+}
+.More-Info-Hotel .modal-content {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    text-align: center;
+}
+.close-modal {
+    position: absolute;
+    top: 3rem;
+    right: 0.7rem;
+    width: 3rem;
+    height: 3rem;
+    cursor: pointer;
+    background-color: transparent;
+}
+img.img-fluid.d-block.mx-auto {
+    width: 70%;
+    max-height: 70vh;
+    margin: 15px;
+}
+img.img-fluid {
+    max-height: 230px;
+    height: 100vh;
+    width: 100%;
+}
+.vile-pays-btn {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 1rem 0;
+}
+#reserve-btn {
+    all: unset;
+    float: right;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px;
+    color: var(--white-color);
+    background: var(--primary-color);
+    cursor: pointer;
+}
+#reserve-btn:hover{
+    background: var(--hover-color);
+    transition: .5s ease;
+}
+@media (max-width:767px){
+    .Article {
+        width:100%;
+    }
+    .row {
+    --bs-gutter-x: -7.5rem;
+    }
+}
+@media (max-width: 415px){
+.row {
+    --bs-gutter-x: -1.2rem;
+}
+}
+@media screen and (min-width: 767px){
+    section.masthead .masthead-heading {
+        line-height: 0.5rem;
+    }
+}
+@media screen and (max-width: 767px){
+    .container-head {
+        position: relative;
+        bottom: 140px;
+    }
+    .formRese {
+        margin: 0px 90px 0px 90px;
+        border-radius: 10px 10px 0 0;
+        box-shadow: 0px -7px 50px 10px #0000007d;
+        position: relative;
+        bottom: 140px;
+    }
+    section.masthead .masthead-heading{
+        font-size: 2.5rem;
+        color: #ffffff;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+    #Country {
+        width: 90%;
+        margin: 10px;
+        text-align: center;
+    }
+    .City{
+        width: 90%;
+        margin: 10px;
+        text-align: center;
+    }
+    #DateDepart {
+        width: 90%;
+        margin: 10px;
+        text-align: center;
+    }
+    #DateArivee {
+        width: 90%;
+        margin: 10px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    #Rechercher {
+        cursor: pointer;
+        display: block;
+        margin: auto;
+    }
+}
+
